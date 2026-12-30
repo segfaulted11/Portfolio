@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project Details | Rakin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container">
+        <a class="logo" href="index.html">seg<span>.</span></a
+        ><a class="back-link" href="index.html#projects">← Back to projects</a>
+      </nav>
+    </header>
+    <main class="project-detail container">
+      <p class="eyebrow">PROJECT DETAILS</p>
+      <h1 id="project-title">Project</h1>
+      <p class="hero-lead" id="project-subtitle"></p>
+      <div class="detail-banner" id="detail-banner"></div>
+      <div class="detail-layout">
+        <div class="detail-main">
+          <section>
+            <div class="section-kicker">OVERVIEW</div>
+            <h2>About this <span>project.</span></h2>
+            <p id="project-description"></p>
+          </section>
+          <section>
+            <div class="section-kicker">THE BUILD</div>
+            <h2>Challenges <span>& lessons.</span></h2>
+            <p id="project-challenges"></p>
+          </section>
+          <section>
+            <div class="section-kicker">WHAT'S NEXT</div>
+            <h2>Future <span>improvements.</span></h2>
+            <p id="project-future"></p>
+          </section>
+        </div>
+        <aside class="detail-sidebar">
+          <div class="detail-box">
+            <h3>Technology stack</h3>
+            <div class="skill-tags" id="project-stack"></div>
+          </div>
+          <div class="detail-box">
+            <h3>Project links</h3>
+            <a
+              class="detail-link"
+              id="live-link"
+              href="#"
+              target="_blank"
+              rel="noreferrer"
+              >Live project ↗</a
+            ><a
+              class="detail-link"
+              id="github-link"
+              href="#"
+              target="_blank"
+              rel="noreferrer"
+              >GitHub repository ↗</a
+            >
+            <p class="small-note" id="link-note"></p>
+          </div>
+        </aside>
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="container footer-inner">
+        <a class="logo" href="index.html">seg<span>.</span></a>
+        <p>© <span id="year"></span> Seg.</p>
+        <a href="index.html#projects">All projects ↑</a>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
